@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.subtitle }}">
+<link rel="icon" href="{{ '/logo.svg' | relative_url }}" type="image/svg+xml">
+<style>
+:root{--ink:#1c2430;--muted:#5b6673;--accent:#1d3557;--line:#d9dde2;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+a{color:#2b6a9e;text-decoration:none}
+a:hover{color:#16405f;text-decoration:underline}
+a:focus-visible{outline:3px solid #8aa4c8;outline-offset:2px}
+header{border-bottom:1px solid var(--line);padding:44px 0 32px}
+header .wrap{display:flex;align-items:center;gap:28px}
+/* Logo: replace logo.svg with any image (svg, png, jpg) keeping this name, or edit src in the <img> tag */
+.logo{width:96px;height:112px;object-fit:contain;flex:none}
+h1{margin:0;font-size:2.1rem;line-height:1.15;color:var(--accent)}
+.sub{margin:6px 0 0;color:var(--muted)}
+.gh{display:inline-block;margin-top:10px;font:.9rem system-ui,sans-serif}
+main{padding-bottom:6px}
+h2{font-size:1.35rem;color:var(--accent);margin:36px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+p{margin:0 0 14px;text-align:justify;hyphens:auto}
+ul{margin:0;padding-left:1.2em}
+li{margin:4px 0}
+/* nested list under a person (dblp / Google Scholar) shown as a small line */
+li>ul{list-style:none;padding-left:0;margin:0;font:.85rem system-ui,sans-serif;color:var(--muted)}
+li>ul li{margin:0}
+/* add {: .cols} right after a list in index.md to show it in two columns */
+ul.cols{columns:2;column-gap:32px}
+ul.cols li{break-inside:avoid}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:20px 0 40px;color:var(--muted);font:.85rem system-ui,sans-serif}
+@media (max-width:560px){ul.cols{columns:1}header .wrap{gap:18px}.logo{width:68px;height:80px}h1{font-size:1.6rem}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img class="logo" src="{{ '/logo.svg' | relative_url }}" alt="Group logo">
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p class="sub">{{ page.subtitle }}</p>
+      <a class="gh" href="https://github.com/liisgroup/liisgroup.github.io">View on GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+{{ content }}
+</main>
+
+<footer>
+  <div class="wrap">Logics, Interaction and Intelligent Systems · Universidad Nacional de Córdoba, Argentina</div>
+</footer>
+
+</body>
+</html>

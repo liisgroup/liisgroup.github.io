@@ -76,8 +76,8 @@ LIIS is formed by researchers and students of the CS Section of the [Facultad de
 
 Most publications can be found in the respective pages of the members of the group.
 
----
+<!-- ---
 
 Logics, Interaction and Intelligent Systems · Universidad Nacional de Córdoba · Facultad de Matemática, Astronomía, Física y Computación (FAMAF)
 
-[Medina Allende S/N, Ciudad Universitaria, Córdoba, Argentina](https://maps.app.goo.gl/HGDSo67cSoHu8U1g6)
+[Medina Allende S/N, Ciudad Universitaria, Córdoba, Argentina](https://maps.app.goo.gl/HGDSo67cSoHu8U1g6) -->

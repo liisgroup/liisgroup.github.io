@@ -57,14 +57,14 @@ LIIS is formed by researchers and students of the CS Section of the [Facultad de
 - [Andres Saravia](https://andresrsaravia.github.io/)
 - Nahuel Seiler
 - Leonardo Torres
-- Francisco Trucco
+- [Francisco Trucco](https://frantrucco.github.io/)
 {: .cols}
 
 ## Main Research Areas (in alphabetic order)
 
 - Automated Reasoning
 - Dynamic Logics
-- Interactive Proof
+- Interactive Proofs
 - Knowledge Representation
 - Modal Logics
 - Multi-agent Systems

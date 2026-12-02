@@ -44,7 +44,6 @@ LIIS is formed by researchers and students of the CS Section of the [Facultad de
 
 - Facundo Bustos
 - José Doffo
-- Hernan Maina
 - Mauricio Martel
 - Ezequiel Medina
 - [Nicolás Ocampo](https://www.benjaminocampo.com/)
